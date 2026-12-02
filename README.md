@@ -9,8 +9,8 @@ from. There is nothing to build here and nothing to install by hand — the serv
 | | |
 |---|---|
 | file | `chameleon-rig.zip` |
-| size | 405158 bytes |
-| sha1 | `9cec4798cbe6bcf251ffcba0128364015af21138` |
+| size | 842794 bytes |
+| sha1 | `9c58901ada1038daa98bac0f1bdf7d6e883f9967` |
 
 The sha1 is what the server sends alongside the URL so clients cache the pack rather than
 re-downloading it on every join. **It changes every time the pack is regenerated**, and a stale
